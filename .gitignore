@@ -4,3 +4,6 @@ node_modules/
 __pycache__/
 data/network.json
 data/*.tmp
+
+# mcp-publisher login tokens (credentials, never commit)
+.mcpregistry_*
